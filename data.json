@@ -27,9 +27,15 @@
     },
     {
       "start": "12:30",
-      "end": "15:00",
+      "end": "13:00",
       "status": "available",
       "label": "Available"
+    },
+    {
+      "start": "13:00",
+      "end": "15:00",
+      "status": "vacation",
+      "label": "Vacation"
     },
     {
       "start": "15:00",
