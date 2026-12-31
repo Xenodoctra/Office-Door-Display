@@ -15,15 +15,9 @@
   "scheduleItems": [
     {
       "start": "06:00",
-      "end": "09:00",
+      "end": "11:00",
       "status": "available",
       "label": "Available"
-    },
-    {
-      "start": "09:00",
-      "end": "11:00",
-      "status": "off site",
-      "label": "Station 36"
     },
     {
       "start": "11:00",
